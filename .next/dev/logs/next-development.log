@@ -1,0 +1,9 @@
+[00:00:01.583] Server  LOG      ✓ Ready in 818ms
+[00:00:05.538] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:05.908] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:05.908] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:05.908] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765096248468}
+[00:00:07.729] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/rooms color: rgb(120, 120, 120) color: inherit {"dp":"/rooms","o":"http://localhost:3000/rooms","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765096250281}
+[00:00:10.424] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/rooms/2 color: rgb(120, 120, 120) color: inherit {"dp":"/rooms/[id]","o":"http://localhost:3000/rooms/2","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765096252984}
+[00:00:24.799] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/my-bookings color: rgb(120, 120, 120) color: inherit {"dp":"/my-bookings","o":"http://localhost:3000/my-bookings","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765096267346}
+[00:00:50.891] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/rooms color: rgb(120, 120, 120) color: inherit {"dp":"/rooms","o":"http://localhost:3000/rooms","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765096293450}

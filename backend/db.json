@@ -1,0 +1,8 @@
+{
+  "rooms": [
+    { "id": 1, "name": "Conference Room A", "capacity": 10 },
+    { "id": 2, "name": "Conference Room B", "capacity": 20 }
+  ],
+
+  "bookings": []
+}

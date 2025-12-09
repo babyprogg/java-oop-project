@@ -1,0 +1,15 @@
+{
+  "bookingId": "BK-1764215399377",
+  "userId": "user-123",
+  "userName": "John Doe",
+  "roomId": "2",
+  "roomName": "Innovation Hub",
+  "location": "Floor 5, Building B",
+  "date": "2025-12-07",
+  "startTime": "10:49",
+  "endTime": "13:49",
+  "attendees": "3",
+  "purpose": "3",
+  "notes": "3",
+  "bookedAt": "2025-11-27T03:49:59.377Z"
+}
